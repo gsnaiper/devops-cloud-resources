@@ -27,55 +27,55 @@ In order to see Microsoft Azure documents, click on `the link` not the picture. 
 
 | [Azure Interview Guide](resources/azure/Azure-Interview-Guide.pdf) | 
 | -- |
-| <img src="images/azure/Azure-Interview-Guide.jpg" alt="cmakkaya" height="220" width="180" /> |   
+| <img src="images/azure/Azure-Interview-Guide.jpg" alt="Azure Resource" height="220" width="180" /> |   
 
 | [Learning Azure](resources/azure/Azure-Learning-Azure.pdf) | 
 | -- |
-| <img src="images/azure/Azure-Learning-Azure.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/Azure-Learning-Azure.jpg" alt="Azure Resource" height="220" width="180" /> |
 
 | [Azure Tips](resources/azure/Azure-tips.pdf) | 
 | -- |
-| <img src="images/azure/Azure-tips.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/Azure-tips.jpg" alt="Azure Resource" height="220" width="180" /> |
 
 | [Azure Automation](resources/azure/Azure-Automation.pdf) | 
 | -- |
-| <img src="images/azure/Azure-Automation.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/Azure-Automation.jpg" alt="Azure Resource" height="220" width="180" /> |
 
 | [AZ-104 Certification Quick Bytes for you before the exam](resources/azure/AZ-104-Certification-Quick-Bytes-for-you-before-the-exam.pdf) | 
 | -- |
-| <img src="images/azure/AZ-104-Certification-Quick-Bytes-for-you-before-the-exam.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/AZ-104-Certification-Quick-Bytes-for-you-before-the-exam.jpg" alt="Azure Resource" height="220" width="180" /> |
 
 | [AZ-900 Cheatsheet](resources/azure/AZ-900-Cheatsheet.pdf) | 
 | -- |
-| <img src="images/azure/AZ-900-Cheatsheet.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/AZ-900-Cheatsheet.jpg" alt="Azure Resource" height="220" width="180" /> |
 
 | [AZ-900 Hands Notes](resources/azure/AZ-900-hands-notes.pdf) | 
 | -- |
-| <img src="images/azure/AZ-900-hands-notes.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/AZ-900-hands-notes.jpg" alt="Azure Resource" height="220" width="180" /> |
 
 | [Azure Book](resources/azure/Azure-Book.pdf) | 
 | -- |
-| <img src="images/azure/Azure-Book.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/Azure-Book.jpg" alt="Azure Resource" height="220" width="180" /> |
 
 | [Azure DevOps Indhold](resources/azure/Azure-DevOps-indhold.pdf) | 
 | -- |
-| <img src="images/azure/Azure-DevOps-indhold.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/Azure-DevOps-indhold.jpg" alt="Azure Resource" height="220" width="180" /> |
 
-| [Azure Fundementals Exam-AZ-900](resources/azure/Azure-Fundementals-Exam-AZ-900.pdf) | 
+| [Azure Fundamentals Exam-AZ-900](resources/azure/Azure-Fundamentals-Exam-AZ-900.pdf) |
 | -- |
-| <img src="images/azure/Azure-Fundementals-Exam-AZ-900.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/Azure-Fundamentals-Exam-AZ-900.jpg" alt="Azure Fundamentals Exam AZ-900" height="220" width="180" /> |
 
 | [Azure Kubernetes Service](resources/azure/Azure-Kubernetes-Service.pdf) | 
 | -- |
-| <img src="images/azure/Azure-Kubernetes-Service.jpg" alt="cmakkaya" height="180" width="250" /> |
+| <img src="images/azure/Azure-Kubernetes-Service.jpg" alt="Azure Resource" height="180" width="250" /> |
 
 | [Azure Virtual Desktop Ortamına Baslagıç Kitabı-TR](resources/azure/Azure-Virtual-Desktop-Ortamina-Baslagic-Kitabi-TR.pdf) | 
 | -- |
-| <img src="images/azure/Azure-Virtual-Desktop-Ortamina-Baslagic-Kitabi-TR.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/Azure-Virtual-Desktop-Ortamina-Baslagic-Kitabi-TR.jpg" alt="Azure Resource" height="220" width="180" /> |
 
 | [Kubernetes on Azure](resources/azure/Kubernetes-on-Azure.pdf) | 
 | -- |
-| <img src="images/azure/Kubernetes-on-Azure.jpg" alt="cmakkaya" height="220" width="180" /> |
+| <img src="images/azure/Kubernetes-on-Azure.jpg" alt="Azure Resource" height="220" width="180" /> |
 
 
 

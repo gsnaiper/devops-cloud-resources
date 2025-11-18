@@ -38,50 +38,50 @@ I hope they are useful to you.
 
 # AWS Resources
 
-| [AWS-Interview-Guide](resources/aws/AWS-Interview-Guide.pdf) | [Implementing DevSecOps in AWS](resources/aws/Aws-Implementing-DevSecOps-in-AWS.pdf) | [AWS Certified Solutions Architect Associate Guide](resources/aws/AWS-Certified-Solutions-Architect-Associate-Guide.pdf) |     
-| --|-- |-- |
-|<img src="images/aws/AWS-Interview-Guide.jpg" alt="gitlitlab" width="180" /> | <img src="images/aws/Implementing-DevSecOps-in-AWS.jpg" alt="gitlitlab" width="180" /> |   <img src="images/aws/AWS-Certified-Solutions-Architect-Associate-Guide.jpg" alt="gitlitlab" width="180" /> | 
+| [AWS-Interview-Guide](resources/aws/AWS-Interview-Guide.pdf) | [Implementing DevSecOps in AWS](resources/aws/Aws-Implementing-DevSecOps-in-AWS.pdf) | [AWS Certified Solutions Architect Associate Guide](resources/aws/AWS-Certified-Solutions-Architect-Associate-Guide.pdf) |
+| -- | -- | -- |
+|<img src="images/aws/AWS-Interview-Guide.jpg" alt="AWS Interview Guide" width="180" /> | <img src="images/aws/Implementing-DevSecOps-in-AWS.jpg" alt="DevSecOps in AWS" width="180" /> |   <img src="images/aws/AWS-Certified-Solutions-Architect-Associate-Guide.jpg" alt="AWS Solutions Architect Guide" width="180" /> | 
 
-|[AWS Services as SketchBook](resources/aws/AWS-Services-as-Sketchbook.pdf) | [AWS Cloud Practitioner Exam Guide](resources/aws/AWS-Cloud-Practitioner-Exam-Guide.pdf) |     |
-| --|-- |-- |
-|  <img src="images/aws/AWS-Services-as-Sketchbook.jpg" width="180" /> | <img src="images/aws/AWS-Cloud-Practitioner-Exam-Guide.jpg" width="180" /> | [Add in `Readme.md`](https://github.com/cmakkaya/devops-cloud-resources/edit/main/README.md) |
+|[AWS Services as SketchBook](resources/aws/AWS-Services-as-Sketchbook.pdf) | [AWS Cloud Practitioner Exam Guide](resources/aws/AWS-Cloud-Practitioner-Exam-Guide.pdf) |
+| -- | -- |
+|  <img src="images/aws/AWS-Services-as-Sketchbook.jpg" alt="AWS Services Sketchbook" width="180" /> | <img src="images/aws/AWS-Cloud-Practitioner-Exam-Guide.jpg" alt="AWS Cloud Practitioner Guide" width="180" /> |
 
 
 
 # AZURE Resources
 Note: In order to see Microsoft Azure documents, click on [the page link](azure-README.md) not the picture. Pictures give a preview of the first page of Microsoft Azure documents.
 
-| [Microsoft Azure Documents](azure-README.md)   - [the page link](azure-README.md)|    
-| --|
-|<img src="images/azure.jpg" height="500" width="500" /> |
+| [Microsoft Azure Documents](azure-README.md)   - [the page link](azure-README.md)|
+| -- |
+|<img src="images/azure.jpg" alt="Microsoft Azure Resources" height="500" width="500" /> |
 
 
 
 
 # GCP Resources
 
-| [A Comlete Guide to GCP](resources/gcp/A-Comlete-Guide-to-GCP.pdf) |      |
-| --| --|
-|<img src="images/gcp/A-Comlete-Guide-to-GCP.jpg"  width="180" /> | [Add in `Readme.md`](https://github.com/cmakkaya/devops-cloud-resources/edit/main/README.md) |
+| [A Complete Guide to GCP](resources/gcp/A-Complete-Guide-to-GCP.pdf) |
+| -- |
+|<img src="images/gcp/A-Complete-Guide-to-GCP.jpg" alt="GCP Guide" width="180" /> |
 
 
 
 
 # DevOps Resources
  
-| [Learning ansible](resources/devops/ansible-learning.pdf) |  [Top DevOps Interview Questions](resources/devops/Top-DevOps-Interview-Questions.pdf) |  [Kubernetes Best Practices](resources/devops/Kubernetes-Best-Practices.pdf) | 
-| --| --| --|
-|<img src="images/devops/ansible-learning.jpg" alt="gitlitlab" width="180" /> |  <img src="images/devops/Top-DevOps-Interview-Questions.jpg" alt="gitlitlab" width="180" /> | <img src="images/devops/Kubernetes-Best-Practices.jpg" alt="gitlitlab" width="180" /> | 
+| [Learning ansible](resources/devops/ansible-learning.pdf) |  [Top DevOps Interview Questions](resources/devops/Top-DevOps-Interview-Questions.pdf) |  [Kubernetes Best Practices](resources/devops/Kubernetes-Best-Practices.pdf) |
+| -- | -- | -- |
+|<img src="images/devops/ansible-learning.jpg" alt="Ansible Learning" width="180" /> |  <img src="images/devops/Top-DevOps-Interview-Questions.jpg" alt="DevOps Interview Questions" width="180" /> | <img src="images/devops/Kubernetes-Best-Practices.jpg" alt="Kubernetes Best Practices" width="180" /> | 
 
 
-[Docker & Docker Swarm](resources/devops/Docker&Docker-Swarm.pdf) |   [The State of DevOps tools](resources/devops/The-State-of-DevOps-tools.pdf) | [Terraform Associate Certification](resources/devops/250-Practice-Questions-For-Terraform-Associate-Certification.pdf) | 
-| --| --| --| 
-|<img src="images/devops/Docker&Docker-Swarm.jpg" alt="gitlitlab" width="180" /> |<img src="images/devops/The-State-of-DevOps-tools.jpg" alt="gitlitlab" width="180" /> | <img src="images/devops/250-Practice-Questions-For-Terraform-Associate-Certification.jpg" alt="gitlitlab" width="180" /> |
+[Docker & Docker Swarm](resources/devops/Docker&Docker-Swarm.pdf) |   [The State of DevOps tools](resources/devops/The-State-of-DevOps-tools.pdf) | [Terraform Associate Certification](resources/devops/250-Practice-Questions-For-Terraform-Associate-Certification.pdf) |
+| -- | -- | -- |
+|<img src="images/devops/Docker&Docker-Swarm.jpg" alt="Docker & Docker Swarm" width="180" /> |<img src="images/devops/The-State-of-DevOps-tools.jpg" alt="State of DevOps Tools" width="180" /> | <img src="images/devops/250-Practice-Questions-For-Terraform-Associate-Certification.jpg" alt="Terraform Practice Questions" width="180" /> |
 
 Note: In order to see The other DevOps documents, click on [the page link](devops-README.md) not picture. Pictures give a preview of the first page of devops documents.
-| [The other DevOps documents page](devops-README.md)  - [the page link](devops-README.md)|    
-| --|
-|<img src="images/devops/devops.jpg" height="550" width="470" /> |
+| [The other DevOps documents page](devops-README.md)  - [the page link](devops-README.md)|
+| -- |
+|<img src="images/devops/devops.jpg" alt="DevOps Resources" height="550" width="470" /> |
 
 
 
@@ -90,9 +90,9 @@ Note: In order to see The other DevOps documents, click on [the page link](devop
 
 Note: In order to see cheatsheet documents, click on [the page link](cheatsheet-README.md) not picture. Pictures give a preview of the first page of cheatsheet.
 
-| [Cloud and DevOps Cheat Sheets](cheatsheet-README.md)   - [the page link](cheatsheet-README.md)|    
-| --|
-|<img src="images/cheatsheet.jpg" height="300" width="400" /> |
+| [Cloud and DevOps Cheat Sheets](cheatsheet-README.md)   - [the page link](cheatsheet-README.md)|
+| -- |
+|<img src="images/cheatsheet.jpg" alt="Cheat Sheets" height="300" width="400" /> |
 
 
 
