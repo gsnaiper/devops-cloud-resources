@@ -1,0 +1,45 @@
+# Context Bus Configuration
+# Supports multiple backends: json | sqlite | redis | graph
+# Switch backend via BUS_BACKEND environment variable
+
+backend: ${BUS_BACKEND:-json}
+
+# JSON Backend (default, no dependencies)
+json:
+  path: "./.claude/bus/shared-context.jsonl"
+  auto_create: true
+  max_events: 10000
+
+# SQLite Backend (structured queries, good for medium scale)
+sqlite:
+  path: "./.claude/bus/shared-context.db"
+  auto_create: true
+  tables:
+    events: "CREATE TABLE IF NOT EXISTS events (id INTEGER PRIMARY KEY AUTOINCREMENT, ts TEXT, topic TEXT, payload TEXT, source TEXT)"
+    kv: "CREATE TABLE IF NOT EXISTS kv (k TEXT PRIMARY KEY, v TEXT, updated_at TEXT)"
+
+# Redis Backend (distributed, high performance)
+redis:
+  url: "${REDIS_URL:-redis://localhost:6379/0}"
+  prefix: "skill:"
+  ttl: 86400  # 24 hours
+  max_connections: 10
+
+# Neo4j Graph Backend (complex relationships)
+graph:
+  uri: "${NEO4J_URI:-bolt://localhost:7687}"
+  user: "${NEO4J_USER:-neo4j}"
+  password_env: "NEO4J_PASSWORD"
+  database: "${NEO4J_DB:-neo4j}"
+
+# Performance settings
+performance:
+  batch_size: 100
+  flush_interval: 5
+  compression: false
+
+# Security
+security:
+  encrypt_payload: false
+  mask_secrets: true
+  audit_log: true

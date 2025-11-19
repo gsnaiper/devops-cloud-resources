@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# Pre-commit hook - Fast validation (≤10s budget)
+set -euo pipefail
+
+[ "${SKIP_HOOKS:-0}" = "1" ] && exit 0
+
+ROOT="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
+SKILL_DIR="${ROOT}/.claude/skills/devops-knowledge-base"
+
+# Fast checks only (no network, no heavy computation)
+timeout 10s bash -c '
+  # Check 1: Required tools available
+  for tool in jq git find grep; do
+    command -v "$tool" >/dev/null 2>&1 || { echo "Missing tool: $tool"; exit 1; }
+  done
+
+  # Check 2: Skill structure intact
+  [ -f "'"$SKILL_DIR"'/skill.yaml" ] || { echo "Missing skill.yaml"; exit 1; }
+  [ -f "'"$SKILL_DIR"'/scripts/bus.sh" ] || { echo "Missing bus.sh"; exit 1; }
+
+  # Check 3: No secrets in staged files (basic pattern matching)
+  if git diff --cached --name-only | grep -qE "\.(env|secret|key|pem|crt)$"; then
+    echo "WARNING: Potential secret files in commit"
+    echo "Please review carefully before committing"
+  fi
+
+  # Check 4: JSON/YAML validity (if present in staged files)
+  for file in $(git diff --cached --name-only | grep -E "\.(json|ya?ml)$"); do
+    if [ -f "$file" ]; then
+      case "$file" in
+        *.json)
+          jq empty "$file" 2>/dev/null || { echo "Invalid JSON: $file"; exit 1; }
+          ;;
+        *.yaml|*.yml)
+          if command -v yq >/dev/null 2>&1; then
+            yq eval . "$file" >/dev/null 2>&1 || { echo "Invalid YAML: $file"; exit 1; }
+          fi
+          ;;
+      esac
+    fi
+  done
+
+  echo "✓ Pre-commit checks passed"
+' || {
+  echo "✗ Pre-commit checks failed or timed out"
+  echo "To skip hooks: SKIP_HOOKS=1 git commit ..."
+  exit 1
+}
+
+exit 0

@@ -1,0 +1,101 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2025-11-19T04:16:00Z",
+  "repository": "devops-cloud-resources",
+  "skills": [
+    {
+      "id": "devops-knowledge-base",
+      "name": "DevOps Knowledge Base Manager",
+      "archetype": "doc-ops",
+      "version": "0.1.0",
+      "status": "active",
+      "created_at": "2025-11-19",
+      "entrypoint": "./.claude/skills/devops-knowledge-base/scripts/skill-run.sh",
+      "capabilities": [
+        "index",
+        "search",
+        "validate",
+        "stats",
+        "agents",
+        "auto-doc"
+      ],
+      "bus": {
+        "topics": {
+          "jobs": "devops-knowledge-base.jobs",
+          "results": "devops-knowledge-base.results"
+        },
+        "backends": ["json", "sqlite", "redis", "graph"]
+      },
+      "agents": [
+        {
+          "name": "doc-indexer",
+          "script": "agents/agent.doc-indexer.sh",
+          "description": "Indexes documentation files"
+        },
+        {
+          "name": "link-checker",
+          "script": "agents/agent.link-checker.sh",
+          "description": "Validates external links"
+        },
+        {
+          "name": "stats-collector",
+          "script": "agents/agent.stats-collector.sh",
+          "description": "Collects repository statistics"
+        }
+      ],
+      "docs": {
+        "readme": "./.claude/skills/devops-knowledge-base/README.md",
+        "official_links": [
+          {
+            "name": "Kubernetes Documentation",
+            "url": "https://kubernetes.io/docs/home/",
+            "last_checked": "2025-11-19"
+          },
+          {
+            "name": "Docker Documentation",
+            "url": "https://docs.docker.com/",
+            "last_checked": "2025-11-19"
+          },
+          {
+            "name": "Terraform Documentation",
+            "url": "https://developer.hashicorp.com/terraform/docs",
+            "last_checked": "2025-11-19"
+          },
+          {
+            "name": "AWS Documentation",
+            "url": "https://docs.aws.amazon.com/",
+            "last_checked": "2025-11-19"
+          },
+          {
+            "name": "Azure Documentation",
+            "url": "https://learn.microsoft.com/en-us/azure/",
+            "last_checked": "2025-11-19"
+          },
+          {
+            "name": "Google Cloud Documentation",
+            "url": "https://cloud.google.com/docs",
+            "last_checked": "2025-11-19"
+          }
+        ],
+        "autoupdate": true
+      },
+      "tags": [
+        "devops",
+        "cloud",
+        "documentation",
+        "aws",
+        "azure",
+        "gcp",
+        "kubernetes",
+        "docker",
+        "terraform"
+      ]
+    }
+  ],
+  "metadata": {
+    "total_skills": 1,
+    "active_skills": 1,
+    "bus_backend": "json",
+    "last_updated": "2025-11-19T04:16:00Z"
+  }
+}

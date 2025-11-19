@@ -1,0 +1,156 @@
+id: "devops-knowledge-base"
+name: "DevOps Knowledge Base Manager"
+archetype: "doc-ops"
+version: "0.1.0"
+owner: "cmakkaya"
+created_at: "2025-11-19"
+
+description: >
+  Centralized knowledge base management for DevOps and Cloud resources.
+  Provides automated indexing, search, link validation, and documentation
+  maintenance across AWS, Azure, GCP, Kubernetes, Docker, Terraform, and more.
+
+entrypoint: "./.claude/skills/devops-knowledge-base/scripts/skill-run.sh"
+
+capabilities:
+  - index        # Index all documentation and resources
+  - search       # Search across all content
+  - validate     # Validate links and structure
+  - stats        # Generate statistics
+  - agents       # Run parallel micro-agents
+  - auto-doc     # Automatic documentation updates
+
+interfaces:
+  inputs:
+    - type: "file"
+      pattern: "resources/**/*.pdf"
+      description: "PDF documentation files"
+    - type: "file"
+      pattern: "*.md"
+      description: "Markdown documentation files"
+    - type: "file"
+      pattern: "images/**/*"
+      description: "Documentation preview images"
+  outputs:
+    - type: "file"
+      path: "context/docs/index.json"
+      description: "Searchable documentation index"
+    - type: "file"
+      path: "context/docs/stats.json"
+      description: "Repository statistics"
+    - type: "event"
+      topic: "devops-knowledge-base.results"
+      description: "Agent execution results"
+
+dependencies:
+  tools:
+    required: ["bash", "jq", "git", "find", "grep", "awk", "sed", "curl", "date"]
+    optional: ["yq", "sqlite3", "redis-cli", "timeout", "flock", "parallel"]
+  external_services:
+    optional: ["redis", "neo4j"]
+
+bus:
+  config: "./.claude/skills/devops-knowledge-base/templates/bus.config.yaml"
+  topics:
+    jobs: "devops-knowledge-base.jobs"
+    results: "devops-knowledge-base.results"
+    events: "devops-knowledge-base.*"
+  backends:
+    - json      # Default, no dependencies
+    - sqlite    # Structured queries
+    - redis     # Distributed, high performance
+    - graph     # Complex relationships (Neo4j)
+
+docs:
+  official:
+    - name: "Kubernetes Documentation"
+      url: "https://kubernetes.io/docs/home/"
+      last_checked: "2025-11-19"
+      category: "devops"
+    - name: "Docker Documentation"
+      url: "https://docs.docker.com/"
+      last_checked: "2025-11-19"
+      category: "devops"
+    - name: "Terraform Documentation"
+      url: "https://developer.hashicorp.com/terraform/docs"
+      last_checked: "2025-11-19"
+      category: "devops"
+    - name: "Ansible Documentation"
+      url: "https://docs.ansible.com/"
+      last_checked: "2025-11-19"
+      category: "devops"
+    - name: "AWS Documentation"
+      url: "https://docs.aws.amazon.com/"
+      last_checked: "2025-11-19"
+      category: "cloud"
+    - name: "Azure Documentation"
+      url: "https://learn.microsoft.com/en-us/azure/"
+      last_checked: "2025-11-19"
+      category: "cloud"
+    - name: "Google Cloud Documentation"
+      url: "https://cloud.google.com/docs"
+      last_checked: "2025-11-19"
+      category: "cloud"
+    - name: "Prometheus Documentation"
+      url: "https://prometheus.io/docs/introduction/overview/"
+      last_checked: "2025-11-19"
+      category: "monitoring"
+    - name: "Grafana Documentation"
+      url: "https://grafana.com/docs/"
+      last_checked: "2025-11-19"
+      category: "monitoring"
+    - name: "Jenkins Documentation"
+      url: "https://www.jenkins.io/doc/"
+      last_checked: "2025-11-19"
+      category: "cicd"
+  autoupdate: true
+  update_hook: "hooks/post-skill-run.d/10-docs-update.sh"
+
+performance:
+  hooks:
+    pre_commit_max_sec: 10
+    pre_push_max_sec: 60
+    post_skill_run_max_sec: 15
+  agents:
+    max_parallel: 4
+    timeout_sec: 300
+  cache:
+    enabled: true
+    ttl_sec: 3600
+
+security:
+  secrets_from_env: true
+  mask_secrets: true
+  audit_log: true
+  no_secrets_in_git:
+    - "*.env"
+    - "*.secret"
+    - "*.key"
+    - "*.pem"
+    - "*.crt"
+    - "*credentials*"
+
+quality:
+  self_test: "./.claude/skills/devops-knowledge-base/scripts/self-test.sh"
+  env_check: "./.claude/skills/devops-knowledge-base/scripts/env-check.sh"
+  ci_compatible: true
+  cloud_compatible: true
+
+tags:
+  - devops
+  - cloud
+  - documentation
+  - knowledge-base
+  - aws
+  - azure
+  - gcp
+  - kubernetes
+  - docker
+  - terraform
+  - ansible
+
+metadata:
+  repository: "devops-cloud-resources"
+  language: "bash"
+  license: "MIT"
+  support: "https://github.com/cmakkaya/devops-cloud-resources/issues"

@@ -1,0 +1,16 @@
+# Skill-specific ignores
+
+# Generated files
+*.log
+tmp/
+cache/
+
+# Environment overrides (use .env.example as template)
+.env
+!.env.example
+
+# Bus data (regenerated on each run)
+../../bus/
+
+# Test artifacts
+test-results/

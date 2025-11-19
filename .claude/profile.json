@@ -1,0 +1,51 @@
+{
+  "repo_name": "devops-cloud-resources",
+  "archetype": "doc-ops",
+  "description": "Централизованная база знаний по DevOps и Cloud технологиям с автоматической индексацией и поиском",
+  "stack": {
+    "cloud_providers": ["AWS", "Azure", "GCP"],
+    "devops_tools": [
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "Ansible",
+      "Jenkins",
+      "Prometheus",
+      "Grafana",
+      "Git"
+    ],
+    "cicd": ["AWS CodePipeline", "Jenkins", "GitOps", "Argo CD", "Tekton"],
+    "languages": ["Shell", "Python"],
+    "content_types": ["PDF", "Markdown", "Images"]
+  },
+  "structure": {
+    "resources": {
+      "aws": "AWS certification guides, interview questions, architecture guides",
+      "azure": "Microsoft Azure documentation and guides",
+      "gcp": "Google Cloud Platform resources",
+      "devops": "Kubernetes, Docker, Ansible, Terraform, CI/CD materials",
+      "cheatsheets": "Quick reference guides",
+      "Agu_2024": "Latest additions (August 2024)"
+    },
+    "images": "Preview images for documentation",
+    "readme_files": [
+      "README.md",
+      "azure-README.md",
+      "devops-README.md",
+      "cheatsheet-README.md"
+    ]
+  },
+  "detected_services": [
+    "Knowledge Base Management",
+    "Document Indexing",
+    "Search & Discovery",
+    "Link Validation",
+    "Content Organization"
+  ],
+  "build_tools": ["bash", "find", "grep", "awk", "sed"],
+  "package_manager": "none",
+  "ci_detected": false,
+  "cloud_config_detected": false,
+  "api_contracts_detected": false,
+  "profile_generated_at": "2025-11-19T04:16:00Z"
+}

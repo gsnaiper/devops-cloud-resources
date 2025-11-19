@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# Pre-push hook - Medium validation (≤60s budget)
+set -euo pipefail
+
+[ "${SKIP_HOOKS:-0}" = "1" ] && exit 0
+
+ROOT="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
+SKILL_DIR="${ROOT}/.claude/skills/devops-knowledge-base"
+
+echo "Running pre-push validation..."
+
+timeout 60s bash -c '
+  cd "'"$ROOT"'"
+
+  # Run self-test in FAST mode
+  FAST=1 bash "'"$SKILL_DIR"'/scripts/self-test.sh" || {
+    echo "Self-test failed"
+    exit 1
+  }
+
+  # Check git history for accidentally committed secrets
+  if git log --all --source --full-history -S "password\|secret\|api_key" --pretty=format:"%h %s" | head -5 | grep -qi "secret\|password"; then
+    echo "WARNING: Possible secrets found in git history"
+    echo "Please audit recent commits"
+  fi
+
+  echo "✓ Pre-push validation passed"
+' || {
+  echo "✗ Pre-push validation failed or timed out"
+  echo "To skip: SKIP_HOOKS=1 git push ..."
+  exit 1
+}
+
+exit 0

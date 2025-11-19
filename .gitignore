@@ -1,0 +1,71 @@
+# C.R.A.F.T. Skill - Security & Generated Files
+
+# Secrets and credentials
+*.env
+!*.env.example
+*.secret
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*credentials*
+*password*
+*token*
+
+# Context Bus Data (can be regenerated)
+.claude/bus/
+*.jsonl
+*.db
+*.db-journal
+
+# Generated context files
+context/docs/index.json
+context/docs/stats.json
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+*.code-workspace
+
+# Build artifacts
+dist/
+build/
+*.pyc
+__pycache__/
+node_modules/
+
+# Testing
+coverage/
+.coverage
+htmlcov/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Large files (optional - uncomment if needed)
+# *.pdf
+# *.zip
+# *.tar.gz
