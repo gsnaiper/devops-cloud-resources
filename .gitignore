@@ -14,3 +14,12 @@ Thumbs.db
 *.tmp
 *.bak
 *.log
+
+# PDF Converter outputs (uncomment to include converted files)
+markdown_docs/
+pdf_conversion.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
