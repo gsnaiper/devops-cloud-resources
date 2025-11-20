@@ -1,26 +1,38 @@
-# DevOps-Cloud-Resources (PDF Books)
+# DevOps-DevSecOps-Cloud-Resources (PDF Books)
 
 ![picture of article](./entry.jpg)
 
 ## About This Repository
 
+🧠 While working as a DevOps and Cloud engineer, I have been constantly researching and reading documentation to solve various real-world infrastructure, networking, automation, integration, security, and other problems that I encounter. Over the years, I’ve personally compiled this collection from various GitHub repositories, LinkedIn shares, technical blogs, the official websites, and other reliable sources, and then archived them 📂.
 
-🔎 You may find resources (books, notes, interview questions, exam questions, cheat sheets, whitepapers, guides, hands-on, handbooks, etc.) about  `DevOps Tools`  and  `Cloud Systems`.
+🔎 You'll definitely find valuable resources  (books, notes, interview questions, exam questions, cheat sheets, whitepapers, guides, hands-on, handbooks, etc.) about  `DevOps/DevSecOps Tools`  and  `Cloud Systems` in here. 
 
-📚 In this repository, I am adding useful resources here to reach them when I need them, and also maybe they can be helpful to others.
+🤝 Instead of keeping this archive private, I’m sharing it to benefit the community. 🌐 It would be great if you could `share` it too, so it can reach more people like you. This archive is not just an eBook list; it is a curated library prepared for professionals, learners, engineers, and job seekers in the IT field.
+This curated PDF library covers everything from Docker, Git, Mock Exams, Cloud / DevOps Interview Questions, AWS/Azure/GCP cloud fundamentals, to advanced topics like Kubernetes, Terraform, CI/CD tools, Scripting, Python, Databases, Operating Systems, Cloud Architecture, and more. Happy reading! ☕
 
-You can also contribute by adding new resources to the repository,
+#
 
-I will try to add new resources to the repository regularly, and I will announce them on my LinkedIn account.
+📢 I will regularly add new resources to the repository and announce them on [my LinkedIn account](https://www.linkedin.com/in/cumhurakkaya/) or [my Medium account](https://cmakkaya.medium.com/). 
+✏️ Don't forget to follow to be informed about new updates.
 
-✏️ Don't forget to follow [my LinkedIn account](https://www.linkedin.com/in/cumhurakkaya/) or [my Medium account](https://cmakkaya.medium.com/)  to be informed about new updates in the repository.
+⭐ Also, thank you for giving `stars` to my GitHub.  I hope they are useful to you.  🙏 I wish you growing success.
 
-⭐ Also, thank you for giving `stars` to my GitHub.
+#
 
-I hope they are useful to you.
+# 📢 Important Notice ❗ 
+📚 Books in this repo and books from other GitHub repositories, LinkedIn shares, technical blogs, the official websites, and other reliable sources have been brought together in [this article](https://cmakkaya.medium.com/2025s-largest-free-devops-cloud-devsecops-pdf-ebooks-library-600-downloadable-updated-pdf-4d93c894bd41#7d9b) by me. `I have indexed the cover pages, author, page count, and introductions.` You can find PDF ebooks on DevOps, DevSecOps, SRE, CISO, and Cloud Computing in [this article](https://cmakkaya.medium.com/2025s-largest-free-devops-cloud-devsecops-pdf-ebooks-library-600-downloadable-updated-pdf-4d93c894bd41#7d9b). 
+🎯 I recommend that you take a look.  You'll definitely find valuable resources there. Happy reading! ☕
 
-🙏 I wish you growing success.
+🔗 You can reach this archive compiled in the Medium article:
+[2025's Largest Free DevOps, Cloud, DevSecOps PDF eBooks Library - 600+ Downloadable Updated PDF Collection](https://cmakkaya.medium.com/2025s-largest-free-devops-cloud-devsecops-pdf-ebooks-library-600-downloadable-updated-pdf-4d93c894bd41#7d9b).
+![image](https://github.com/user-attachments/assets/3307166b-8bb0-4800-8087-4f656ca6becd)
 
+🚀 2025’s the most comprehensive DevOps, DevSecOps, SRE, CISO, and Cloud Computing PDF eBooks archive online - Contains 617 Free Downloadable PDFs in [this article](https://cmakkaya.medium.com/2025s-largest-free-devops-cloud-devsecops-pdf-ebooks-library-600-downloadable-updated-pdf-4d93c894bd41#7d9b).
+🔍 Are you looking to level up your DevOps/DevSecOps and Cloud Computing skills in 2025 by accessing the best PDF eBook library on the web? You’re in the right place. This article has 617 📚 downloadable PDF documents, and they are the largest & most updated collection of IT Technologies — all in one place!
+This curated library covers everything from Docker, Git, Mock Exams, Cloud / DevOps Interview Questions, AWS/Azure/GCP cloud fundamentals, to advanced topics like Kubernetes, Terraform, CI/CD tools, Scripting, Python, Databases, Operating Systems, Cloud Architecture, and more.
+
+#
 
 # Resources Library
 ### Resources Library consists of 5 sections: 
@@ -28,11 +40,13 @@ I hope they are useful to you.
 2. Azure Resources
 3. GCP Resources
 4. DevOps Resources
-5. Cheat Sheets 
+5. Cheat Sheets
+6. August 2024 updates
+7. May 2025 updates (✨New!🛎️)
 
 ### Note: 
-1. In order to see documents, click on `the links below` not the picture. Pictures give a preview of the first page of documents or redirect to Github download page for pdf documents.
-2. If you get a "`Unable to render rich display`" error when opening documents, click on `Download` and download the document to your computer then open it.
+1. In order to see documents, click on `the links below`, not the picture. Pictures give a preview of the first page of documents or redirect to the GitHub download page for PDF documents.
+2. If you get an "`Unable to render rich display`" error when opening documents, click on `Download` and download the document to your computer, then open it.
 3. Don't forget to report `broken links` to me, please.
 
 
@@ -49,7 +63,7 @@ I hope they are useful to you.
 
 
 # AZURE Resources
-Note: In order to see Microsoft Azure documents, click on [the page link](azure-README.md) not the picture. Pictures give a preview of the first page of Microsoft Azure documents.
+Note: In order to see Microsoft Azure documents, click on [the page link](azure-README.md), not the picture. Pictures give a preview of the first page of the Microsoft Azure documents.
 
 | [Microsoft Azure Documents](azure-README.md)   - [the page link](azure-README.md)|
 | -- |
@@ -78,7 +92,7 @@ Note: In order to see Microsoft Azure documents, click on [the page link](azure-
 | -- | -- | -- |
 |<img src="images/devops/Docker&Docker-Swarm.jpg" alt="Docker & Docker Swarm" width="180" /> |<img src="images/devops/The-State-of-DevOps-tools.jpg" alt="State of DevOps Tools" width="180" /> | <img src="images/devops/250-Practice-Questions-For-Terraform-Associate-Certification.jpg" alt="Terraform Practice Questions" width="180" /> |
 
-Note: In order to see The other DevOps documents, click on [the page link](devops-README.md) not picture. Pictures give a preview of the first page of devops documents.
+Note: In order to see the other DevOps documents, click on [the page link](devops-README.md), not the picture. Pictures give a preview of the first page of the DevOps documents.
 | [The other DevOps documents page](devops-README.md)  - [the page link](devops-README.md)|
 | -- |
 |<img src="images/devops/devops.jpg" alt="DevOps Resources" height="550" width="470" /> |
@@ -88,13 +102,21 @@ Note: In order to see The other DevOps documents, click on [the page link](devop
 
 # Cheat Sheets
 
-Note: In order to see cheatsheet documents, click on [the page link](cheatsheet-README.md) not picture. Pictures give a preview of the first page of cheatsheet.
+Note: In order to see cheatsheet documents, click on [the page link](cheatsheet-README.md), not the picture. Pictures give a preview of the first page of the cheatsheet.
 
 | [Cloud and DevOps Cheat Sheets](cheatsheet-README.md)   - [the page link](cheatsheet-README.md)|
 | -- |
 |<img src="images/cheatsheet.jpg" alt="Cheat Sheets" height="300" width="400" /> |
 
 
+# August 2024 updates
+Click on [the link](https://github.com/cmakkaya/devops-cloud-resources/tree/main/resources/Agu_2024) to see the files.
+![image](https://github.com/user-attachments/assets/fb01a330-9236-494e-b8e6-be81131ec42b)
+
+
+# May 2025 updates
+Click on [the link](https://github.com/cmakkaya/devops-cloud-resources/tree/main/resources/May_2025) to see the files.
+![image](https://github.com/user-attachments/assets/2407c439-9edd-4edf-8d58-057ae540e420)
 
 
 # Connect with me 📫 You can learn more about me
