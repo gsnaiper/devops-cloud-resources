@@ -20,9 +20,13 @@ I hope they are helpful to you.
 ## Note: 
 In order to see DevOps documents, click on `the link` not the picture. Pictures give a preview of the first page of DevOps documents or redirect to Github download page for pdf documents.
 
+| [ElevenLabs API Usage Guide](resources/devops/ElevenLabs-API-Usage.md) |
+| --|
+| Quick reference for authenticating, sending text-to-speech requests, and handling streaming responses with ElevenLabs. |
 
-| [ CD Tools Universe:The Ultimate List ](resources/devops/CICD-Tools-Universe-The-Ultimate-List.pdf) | 
-| --| 
+
+| [ CD Tools Universe:The Ultimate List ](resources/devops/CICD-Tools-Universe-The-Ultimate-List.pdf) |
+| --|
 |<img src="images/devops/CICD-Tools-Universe-The-Ultimate-List.jpg" height="180" width="260" /> |
 
 | [ App Security Awareness-OWAPS Top 10 ](resources/devops/App-Security-Awareness.pdf) | 
